@@ -298,6 +298,8 @@ def test_cli_refuses_a_bad_seed_with_status_2(monkeypatch, capsys, seeds):
         evaluate_module.main()
     assert caught.value.code == 2
     assert seeds in capsys.readouterr().err
+
+
 def _case_insensitive(directory):
     probe = directory / "CaseProbe"
     probe.write_text("")
